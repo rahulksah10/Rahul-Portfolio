@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+
+body{
+    height: 100vh;
+    background: #161513;
+    color: white;
+     font-family: "Outfit", sans-serif;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateX(0) rotate(-6deg);
+  }
+  50% {
+    transform: translateX(12px) rotate(-3deg);
+  }
+}

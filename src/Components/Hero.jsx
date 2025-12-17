@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import profile_img from '../assets/profile_img.jpg'
+import IMG_3940 from '../assets/IMG_3940.jpg'
 import resumeFile from '../assets/resume.pdf' // ✅ import your resume
 import AnchorLink from 'react-anchor-link-smooth-scroll'
 
@@ -34,7 +35,7 @@ const Hero = () => {
       {/* Profile Image */}
       <img
         className='h-40 w-40 sm:h-56 sm:w-56 md:h-60 md:w-60 rounded-full object-cover hover:scale-105 duration-500 border border-gray-700'
-        src={profile_img}
+        src={IMG_3940}
         alt='profile'
       />
 

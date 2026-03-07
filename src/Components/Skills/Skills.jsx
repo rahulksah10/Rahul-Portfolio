@@ -35,11 +35,11 @@ const Skills = () => {
     )
   }
 
-  // 🌟 Main Section
+  
   return (
     <div
       id='skills'
-      className='flex flex-col justify-center  lg:min-h-screen items-center gap-16 lg:gap-20 mx-auto my-20  lg:my-0   lg:pb-4 p-6'
+      className='flex flex-col justify-center  lg:min-h-screen items-center gap-16 lg:gap-36 mx-auto my-16  lg:my-0   lg:pb-20 p-6'
     >
       {/* Title */}
       <div className='relative text-center'>

@@ -111,7 +111,7 @@ const Project = () => {
 
 
 
-                        {/* CARD */}
+                       
                         <div className={`relative w-[680px] h-[440px] border-4 border-gray-600  rounded-xl shadow-lg p-6 cursor-pointer flex items-center  animate-pulse
                                 transform transition-transform duration-500 ease-in-out  hover:scale-105 hover:shadow-2xl group`}>
 
@@ -173,19 +173,16 @@ const Project = () => {
 
     return (
         <>
-            <div id="experience" className="flex flex-col lg:min-h-screen overflow-hidden space-y-12 lg:space-y-0 items-center mb-20   " >
-                <div>
+            <div id="project" className="flex flex-col lg:min-h-screen overflow-hidden space-y-12 lg:space-y-0 items-center mb-20 sm:my-0 md:my-2  " >
+                <div className="">
                     <div className='relative  flex  justify-center '>
                         <h1 className=' text-5xl md:text-6xl lg:text-7xl font-medium ' >Projects</h1>
                         <img className='absolute right-1 -bottom-1 -z-1 h-6 md:h-8 lg:h-10' src={theme_pattern} alt="" />
-
-                        {/* <p>I bring expertise in the following skills.</p> */}
                     </div>
                 </div>
-                <div className=" flex flex-col mx-auto  md:flex-row  md:gap-24 md:justify-center   md:items-center   ">
 
 
-
+                <div className=" flex flex-col mx-auto   md:flex-row  md:gap-24 md:justify-center   md:items-center   ">
                     <div className="hidden  lg:flex">
                         <div className=" ">
                             <button
@@ -218,7 +215,7 @@ const Project = () => {
 
                         {/* CARD */}
                         <div style={{ backgroundColor: projectData[current].p_color }} className={`relative mx-auto w-[380px] md:w-[580px] h-[320px]  lg:w-[680px] md:h-[440px] bg-[${projectData[current].p_color}]  rounded-xl shadow-lg  p-8 lg:p-6 cursor-pointer flex items-center 
-        transform transition-transform duration-500 ease-in-out  hover:scale-105 hover:shadow-2xl group`}>
+                          transform transition-transform duration-500 ease-in-out  hover:scale-105 hover:shadow-2xl group`}>
 
                             {/* Floating Badge */}
                             <div className="absolute -left-2 md:-left-12 top-4 transform -rotate-6 animate-[float_1.8s_ease-in-out_infinite]">

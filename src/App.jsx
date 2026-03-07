@@ -9,7 +9,7 @@ import Footer from './Components/footer/Footer'
 import Contact2 from './Components/Contact/Contact2'
 const App = () => {
   return (
-    <div>
+    <div >
       <Navbar />
       <Hero />
       <Skills />

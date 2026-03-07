@@ -26,11 +26,10 @@ const Hero = () => {
     )
   }
 
-  // 🌟 Main Hero Section
   return (
     <div
       id='home'
-      className='flex flex-col items-center text-center h-fit  lg:min-h-screen pt-8 md:pt-20  px-8 sm:px-10 lg:px-16 space-y-8  lg:space-y-10 overflow-hidden'
+      className='flex flex-col items-center text-center h-fit  md:min-h-screen pt-8 md:pt-20  px-8 sm:px-10 lg:px-16 space-y-8  lg:space-y-10 overflow-hidden'
     >
       {/* Profile Image */}
       <img

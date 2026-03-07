@@ -69,7 +69,7 @@ const Design = () => {
 
 
     return (
-        <div id='works' className=' flex flex-col overflow-hidden  items-center gap-20 mx-auto lg:my-16 lg:pb-4'>
+        <div id='design' className=' flex flex-col overflow-hidden  items-center gap-20 mx-auto lg:my-16 lg:pb-4'>
 
             <div className='relative  '>
                 <h1 className='text-5xl md:text-6xl lg:text-7xl font-medium ' > Designs</h1>

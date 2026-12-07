@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react'
-import logo from '../assets/logo.svg'
 import theme_pattern from '../assets/theme_pattern.svg'
 import nav_underline from '../assets/nav_underline.svg'
 import AnchorLink from 'react-anchor-link-smooth-scroll'
@@ -50,8 +49,6 @@ const Navbar = () => {
 
   return (
     <div className='border-b border-b-gray-900 flex gap-4 items-center justify-around px-6  md:px-16  h-20 bg-[#161513] sticky top-0 left-0 z-50'>
-
-      {/* Logo */}
       <div className='relative flex items-center'>
         <h1 className='text-5xl md:text-6xl lg:text-7xl font-medium'>𝓡</h1>
         <img

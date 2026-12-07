@@ -1,15 +1,8 @@
 import React, { useEffect, useState } from 'react'
-import { useForm } from "react-hook-form"
 import theme_pattern from '../../assets/theme_pattern.svg'
-import nav_underline from '../../assets/nav_underline.svg'
 
 const Contact = () => {
-    const {
-        register,
-        handleSubmit,
-        watch,
-        formState: { errors },
-    } = useForm()
+    
 
 
     // skeleton of contact
